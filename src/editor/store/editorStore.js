@@ -1,0 +1,40 @@
+export const initialState = {
+  pages: [
+    { id: 'page-1', name: 'Home', slug: 'home', elements: [] }
+  ],
+  activePage: 'page-1',
+  selectedId: null,
+  hoveredId: null,
+  device: 'desktop',
+  history: [],
+  future: [],
+  clipboard: null,
+  styleClipboard: null,
+  trashedPages: [],
+}
+
+export const actions = {
+  SELECT: 'SELECT',
+  HOVER: 'HOVER',
+  ADD_ELEMENT: 'ADD_ELEMENT',
+  UPDATE_ELEMENT: 'UPDATE_ELEMENT',
+  DELETE_ELEMENT: 'DELETE_ELEMENT',
+  DUPLICATE_ELEMENT: 'DUPLICATE_ELEMENT',
+  MOVE_ELEMENT: 'MOVE_ELEMENT',
+  COPY_ELEMENT: 'COPY_ELEMENT',
+  PASTE_ELEMENT: 'PASTE_ELEMENT',
+  COPY_STYLE: 'COPY_STYLE',
+  PASTE_STYLE: 'PASTE_STYLE',
+  SET_DEVICE: 'SET_DEVICE',
+  UNDO: 'UNDO',
+  REDO: 'REDO',
+  ADD_PAGE: 'ADD_PAGE',
+  DELETE_PAGE: 'DELETE_PAGE',
+  RENAME_PAGE: 'RENAME_PAGE',
+  SET_ACTIVE_PAGE: 'SET_ACTIVE_PAGE',
+  DUPLICATE_PAGE: 'DUPLICATE_PAGE',
+  TRASH_PAGE: 'TRASH_PAGE',
+  RESTORE_PAGE: 'RESTORE_PAGE',
+  PERMANENT_DELETE_PAGE:'PERMANENT_DELETE_PAGE',
+  SET_TRASHED_PAGES: 'SET_TRASHED_PAGES',
+}
